@@ -1,24 +1,54 @@
-# Raghav Kumar Jha — Developer Portfolio
+# Personal Expense Tracker & Budget Advisor
 
-> B.Tech CSE Student | K.R. Mangalam University, Gurugram | Batch 2024–2028
+## Introduction
+This is a beginner-friendly Python project designed to help college students record income and expenses, manage category-wise monthly budgets and understand their spending.
 
-## Repository Index
+## Features
+- Add income and expenses
+- Show all transactions
+- Show monthly category budgets
+- Financial summary with remaining balance and percentage of income spent
+- Monthly spending bar chart
+- Income vs expense line chart
+- Transaction amount histogram
+- Search transactions by category
+- Change a category budget during the program session
 
-| Repository | Description | Tech Stack | Status |
-| --- | --- | --- | --- |
-| [cse103-lab-LAB3](https://github.com/raghavweird-afk/cse103-lab-LAB3) | CSE103 lab coursework | Git, Python, Bash | Active |
-| [developer-portfolio](https://github.com/raghavweird-afk/developer-portfolio) | Portfolio index | Markdown | Active |
+## Python concepts used
+- Classes and objects
+- Inheritance
+- Functions
+- while loop and if-elif-else
+- Lists and dictionaries
+- CSV file handling
+- try-except input validation
+- Matplotlib charts
 
-## Current Skills
+## Files
+- `main.py`: Main menu and program functions
+- `transaction.py`: Transaction, Expense and Income classes
+- `budget.py`: Category budgets and budget alerts
+- `analytics.py`: Financial summary and graphs
+- `transactions.csv`: Sample student transactions
+- `README.md`: Project information
 
-- Python — beginner
-- Git and GitHub — coursework practice
-- Linux terminal and Bash — currently learning
+## Requirements
+Python 3 and Matplotlib.
 
-## Learning Roadmap
+Install Matplotlib:
+```bash
+python -m pip install matplotlib
+```
 
-My next goals are to strengthen Python fundamentals and publish a student portfolio website.
+## Run
+Open the project folder in VS Code, open Terminal, and run:
+```bash
+python main.py
+```
 
-## Progress Tracker
+## Date formats
+Transaction date: `YYYY-MM-DD`
+Budget/chart month: `YYYY-MM`
 
-I am tracking my CSE103 coursework and coding practice.
+## Note
+Budget changes made from the menu last only for the current program session. To change default budgets permanently, edit the dictionary in `budget.py`.
